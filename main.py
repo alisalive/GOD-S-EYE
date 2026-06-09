@@ -79,7 +79,7 @@ def load_config(config_path: str = None) -> dict:
         "output": {"screenshots": True, "json": True, "html": True, "open_browser": False},
         "stealth": {"min_delay": 1.0, "max_delay": 3.0, "rotate_ua": True},
         "paths": {
-            "gods_eye": r"C:\Users\User\Documents\GODs_EYE",
+            "gods_eye": "",
             "wordlists": "./config/wordlists",
             "reports": "./reports",
         },
