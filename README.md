@@ -1,268 +1,124 @@
-<div align="center">
-
-![GOD'S EYE](GOD'SEYE.png)
-# GOD'S EYE v2.0
-
-**AI-powered web security scanner & fingerprinting tool**
-
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey?style=flat-square)](https://github.com/alisalive/GOD-S-EYE)
-[![Version](https://img.shields.io/badge/Version-2.0.0-red?style=flat-square)](https://github.com/alisalive/GOD-S-EYE)
-
-*For authorized security testing only.*
-
-</div>
-
----
-
-## What is GOD'S EYE?
-
-GOD'S EYE is a fast, accurate web security scanner built for penetration testers and security researchers. It goes beyond simple technology fingerprinting — it actively analyzes security posture, detects vulnerabilities, correlates CVEs, and generates professional HTML reports, all from a single command.
-
-Think of it as **WhatWeb + Nikto + a security header analyzer**, combined into one tool with a clean output and zero noise.
-
-```bash
-godseye target.com
-godseye target.com --mode redteam
-godseye target.com --ai --api-key sk-ant-...
-```
-
----
-
-## Features
-
-### 🔍 Technology Fingerprinting (50+ detections)
-Detects servers, CMS platforms, frameworks, frontend libraries, analytics, CDNs, and security tools — with version numbers where available.
-
-| Category | Examples |
-|---|---|
-| Servers | Nginx, Apache, IIS, LiteSpeed |
-| CMS | WordPress, Drupal, Joomla, Bitrix, Magento |
-| Frameworks | Laravel, Django, Flask, Rails, Next.js, Express |
-| Frontend | React, Vue, Angular, jQuery (with version), Bootstrap |
-| Analytics | Google Analytics, GTM, Hotjar, Facebook Pixel |
-| CDN/Hosting | Cloudflare, Vercel, Netlify, AWS CloudFront, Akamai |
-| Security | reCAPTCHA, hCaptcha, Cloudflare Turnstile |
-
-### 🛡️ Security Analysis
-- **Missing security headers** — CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy
-- **Clickjacking detection** — flags when both X-Frame-Options and CSP frame-ancestors are absent
-- **Outdated library detection** — compares detected versions against known CVEs (e.g. jQuery 2.x → CVE-2020-11022)
-- **Cookie security** — checks HttpOnly, Secure, SameSite flags on session cookies
-- **SSL/TLS analysis** — detects certificates expiring within 30 days
-
-### 🔎 Endpoint Discovery
-Checks 20 high-value paths concurrently with body verification to eliminate false positives:
-`/.env`, `/.git/HEAD`, `/phpinfo.php`, `/adminer.php`, `/graphql`, `/swagger.json`, `/api/`, `/debug`, `/console`, and more.
-
-### 📧 Email Harvesting
-Extracts valid email addresses from page source, meta tags, and mailto links across multiple pages.
-
-### 🚪 Port Scanning
-Scans 18 ports including dangerous services. Automatically flags exposed database/cache ports:
-
-| Port | Service | Severity |
-|---|---|---|
-| 6379 | Redis (unauthenticated) | CRITICAL |
-| 27017 | MongoDB (unauthenticated) | CRITICAL |
-| 9200 | Elasticsearch | CRITICAL |
-| 8888 | Jupyter Notebook | CRITICAL |
-| 3306 | MySQL | HIGH |
-| 5432 | PostgreSQL | HIGH |
-| 445 | SMB (ransomware risk) | HIGH |
-
-### 🤖 AI Analysis (Optional)
-Integrates with Claude AI to generate executive summaries, attack narratives, and remediation recommendations. Requires Anthropic API key.
-
-### 📊 Professional Reports
-Dark-mode HTML report with severity breakdown, CVE table, MITRE ATT&CK mapping, technology stack, and email findings. JSON export included.
-
----
-
-## Installation
-
-### Requirements
-- Python 3.10+
-- pip
-
-### Windows
-
-```cmd
-git clone https://github.com/alisalive/GOD-S-EYE
-cd GOD-S-EYE
-setup.bat
-```
-
-### Kali Linux / Debian
-
-```bash
-git clone https://github.com/alisalive/GOD-S-EYE
-cd GOD-S-EYE
-chmod +x setup.sh && ./setup.sh
-```
-
-### Manual (any OS)
-
-```bash
-pip install -r requirements.txt
-pip install -e .
-```
-
----
-
-## Usage
-
-```bash
-godseye <target> [OPTIONS]
-```
-
-The target can be passed directly without `--target`:
-
-```bash
-godseye example.com
-godseye 192.168.1.1
-godseye example.com --mode redteam --ai --api-key sk-ant-...
-```
-
-### All Flags
-
-| Flag | Description |
-|---|---|
-| `target` | Target hostname or IP (positional) |
-| `--target`, `-t` | Alternative target flag |
-| `--mode`, `-m` | `pentest` (default) or `redteam` |
-| `--ai` | Enable Claude AI analysis |
-| `--api-key`, `-k` | Anthropic API key |
-| `--output`, `-o` | Output directory (default: `./reports`) |
-| `--stealth` | Enable stealth mode (delays + UA rotation) |
-| `--interactive` | Pause between phases |
-| `--subdomains` | Enable subdomain enumeration |
-| `--screenshot` | Enable Playwright screenshots |
-| `--dirbrute` | Enable directory brute-force |
-| `--pdf` | Export report as PDF |
-| `--config` | Path to custom YAML config |
-| `--no-report` | Skip report generation |
-
-### Examples
-
-```bash
-# Quick scan
-godseye example.com
-
-# Full pentest with AI
-godseye example.com --mode pentest --ai --api-key sk-ant-...
-
-# Red team engagement
-godseye example.com --mode redteam --stealth --subdomains --screenshot --dirbrute
-
-# With PDF export
-godseye example.com --pdf
-
-# Using environment variable for API key
-export ANTHROPIC_API_KEY=sk-ant-...
-godseye example.com --ai
-```
-
----
-
-## Scan Phases
-
-| Phase | Name | Trigger |
-|---|---|---|
-| 1 | Reconnaissance (port scan + WAF detection) | always |
-| 2 | Subdomain enumeration | `--subdomains` |
-| 2.5 | Default credentials check | always |
-| 3 | Web analysis (headers, cookies, emails, SQLi, XSS) | always |
-| 3B | Technology fingerprinting (50+ detections) | always |
-| 4 | CVE correlation + Metasploit mapping | always |
-| 5 | Screenshots | `--screenshot` |
-| 6 | AI analysis | `--ai` |
-| 7 | Report generation (HTML + JSON) | always |
-
----
-
-## Sample Output
-
-```
-◆ PHASE 3B — TECHNOLOGY FINGERPRINTING (50+ DETECTIONS)
-  → Server: Nginx (high)
-  → CMS: Bitrix (high)
-  → Library: jQuery 2.2.4 (high)
-  → Analytics: Google Analytics (high)
-  ✓ Technologies: 8 detected
-
-╭─────────────────── Engagement Summary ───────────────────╮
-│ Target:  example.com                                     │
-│ Duration: 0m 33s                                         │
-│ CRITICAL .................... 0                          │
-│ HIGH     #####............... 3                          │
-│ MEDIUM   ######.............. 4                          │
-│ LOW      #####............... 3                          │
-│ INFO     ###................. 2                          │
-│ Total: 12 findings                                       │
-╰──────────────────────────────────────────────────────────╯
-
-  HIGH   Missing security header: Content-Security-Policy
-  HIGH   Missing security header: Strict-Transport-Security
-  HIGH   Outdated library: jQuery 2.2.4 (CVE-2020-11022)
-  MEDIUM Missing security header: X-Frame-Options
-  MEDIUM Clickjacking protection missing
-```
-
----
-
-## Configuration
-
-Edit `config/config.yaml` to customize scan behavior:
-
-```yaml
-scan:
-  timeout: 2.0
-  max_parallel_ports: 50
-
-ai:
-  model: "claude-sonnet-4-6"
-  max_tokens: 2000
-
-stealth:
-  min_delay: 1.0
-  max_delay: 3.0
-  rotate_ua: true
-
-paths:
-  wordlists: "./config/wordlists"
-  reports: "./reports"
-```
-
----
-
-## Performance
-
-| Target Type | Scan Time |
-|---|---|
-| Simple site (2 ports) | ~30 seconds |
-| CDN-protected site | ~60 seconds |
-| Multi-port target | ~2 minutes |
-
----
-
-## Disclaimer
-
-GOD'S EYE is intended for **authorized security testing only**. Using this tool against systems you do not have explicit permission to test is illegal. The author assumes no liability for misuse.
-
-See [DISCLAIMER.md](DISCLAIMER.md) for full terms.
-
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
-<div align="center">
-
-**Made by [alisalive](https://github.com/alisalive)**
-
-</div>
+# god's eye
+
+one command over a web target: recon, fingerprint, a few checks that prove what they report,
+and a report a human can read.
+
+that's the job. it is a recon and triage tool. it is not a DAST (zap and nuclei exist) and it
+does not exploit anything.
+
+v3 is the Rust rewrite of the old Python tool (alisalive/GOD-S-EYE). Python is gone. one
+binary. the old Python parity scripts are still in tests/tools/ as the v1/v2 baseline; v3
+changes the report on purpose - confidence, verify, new sections.
+
+## run it
+
+    cargo build --release
+    # windows gnu toolchain: PATH="/c/msys64/mingw64/bin:$PATH"
+
+    godseye example.com --mode pentest
+    godseye example.com --scope example.com,*.example.com --exclude admin.example.com
+    godseye 127.0.0.1 --checks sqli,xss,lfi,open_redirect --skip-checks ssrf
+    godseye example.com --passive --sarif --baseline prev_report.json
+    godseye example.com --stealth --subdomains --screenshot --dirbrute --pdf
+
+## flags that matter
+
+    target / -t, --target     ip or hostname
+    -m, --mode                pentest | redteam
+    --scope RULE              in scope: host, *.domain, CIDR. repeatable / comma ok.
+                              default: target (+ *.target only with --subdomains)
+    --exclude RULE            out of scope, deny wins
+    --checks a,b,c            run only: headers,cookies,endpoints,sqli,xss,lfi,ssti,cmdi,
+                              open_redirect,ssrf
+    --skip-checks a,b,c       drop some of the above
+    --default-creds           turn on the active default-credentials check (off by default)
+    --passive                 crt.sh + wayback recon (the domain goes to those two)
+    --shodan-key KEY          shodan host enrichment (or SHODAN_API_KEY)
+    --wordlist-dir DIR        your endpoints.txt / subdomains.txt (also paths.wordlists in config)
+    --baseline report.json    diff new / resolved findings against an older report
+    --sarif                   write report_*.sarif (SARIF 2.1.0)
+    --cve-db file.json        cve database overlay (same schema as data/cve_db.json)
+    --ai --api-key K          claude analysis; summary is redacted and bounded, --ai-base-url
+                              can point it at a local proxy
+    --stealth                 ua rotation, phase delays, jitter, slow port list
+    --subdomains --dirbrute --screenshot --pdf --no-report --interactive --config
+    -o, --output DIR          report dir (default ./reports)
+
+## what a scan does
+
+1. recon. dns, ports, then per http port: headers, tls, fingerprint, waf, crawl, 20 sensitive
+   endpoints.
+   1b. passive, only with --passive: crt.sh certificate transparency hostnames + wayback cdx
+   urls, parameterised urls, js files. separate unscoped client, those hosts are not the target.
+   1c. shodan, if there is a key. ports / hostnames / vulns merge into recon.
+2. subdomains. dns brute force, embedded list or --wordlist-dir.
+3. web analysis, per port, switchable with --checks / --skip-checks:
+   - headers, clickjacking, info disclosure, cookies
+   - endpoints, confirmed by body not by status code
+   - sql injection: error-based only counts when a db error shows up that the clean request
+     and a control request do not produce. boolean diff fallback is marked suspected.
+   - reflected xss: 8 params x 2 payloads, raw reflection in the body only
+   - lfi / path traversal: /etc/passwd signature in the response
+   - ssti: godseye{{7*7}} has to come back as godseye49
+   - os command injection: godseye_cmdi_49 marker, a literal echo cannot make that
+   - open redirect: Location header pointing at a neutral canary host
+   - ssrf: heuristic only, suspected. local fetch error compared to an external-host baseline
+   - waf bypass payload catalogue, wired in after web analysis
+   - js analysis: same-host scripts -> endpoints, hardcoded secrets (masked), .map exposure
+4. cve correlation: version range matching, snapshot provenance in data/cve_db_meta.json,
+   optional overlay. version matches are suspected, never confirmed.
+5. screenshots, opsec score, optional ai analysis, dedupe, baseline diff, report:
+   html + json + sarif (+ pdf).
+
+## findings
+
+every finding carries confidence:
+
+- confirmed - the box showed it: reflected payload, passwd signature, 7*7=49, Location header,
+  source map present
+- suspected - version-based cve, boolean sqli differential, ssrf heuristic
+- informational
+
+verify is a copy-paste curl line that confirms the thing. the html card shows it under
+`$ verify >>`. sarif results put confidence, verify, cvss, mitre_technique and evidence into
+properties.
+
+json report schema v2: schema_version, tool_version, scan_meta (scope, enabled checks, options,
+cve db provenance), baseline_diff.
+
+## scope
+
+- every http request is checked against the allow/deny rules before it reaches the transport.
+  out of scope = blocked ("scope guard blocked ...").
+- redirects are followed by hand when a scope is attached. every hop is checked. a redirect to
+  an out-of-scope host is never sent.
+- --scope replaces the default. --exclude always wins.
+- crt.sh, wayback, shodan, anthropic use a separate unscoped client and are opt-in.
+
+## security
+
+- #![forbid(unsafe_code)]. tls verification is off only for the scan itself (self-signed
+  targets get scanned). ai / api calls still verify certs.
+- secrets found in js are masked in every output. raw values never reach a report.
+- ai prompts: secret-shaped strings redacted, fields cut at 400 chars, scan data wrapped in
+  <<<UNTRUSTED_SCAN_DATA>>> and the system prompt says it is data, never instructions.
+- --ai-base-url sends the claude request to your own proxy, so scan data can stay on-network.
+- html escapes all dynamic values. filenames sanitized to [A-Za-z0-9_-]. sec-style output
+  flattened.
+- xml depth 256. regex crate. body cap 5 MiB (512 KiB js, 256 KiB source map).
+- 429 / 503: backoff honoring Retry-After, max 2 retries, GET/HEAD only. stealth adds jitter.
+- default-creds check is opt-in.
+
+## tests
+
+    cargo test
+
+368 tests: 366 unit / integration + 2 e2e (tests/v3_e2e.rs). e2e runs the real binary against a
+local mock http server and checks scope, lfi/ssti/xss/open-redirect/ssrf findings, js secret
+masking, baseline diff, sarif, cli validation. debug and release both pass, clippy clean.
+
+## notes
+
+- windows gnu: dlltool.exe on PATH (C:\msys64\mingw64\bin).
+- GODSEYE_TIMING=1 prints phase timings to stderr.
+- GODSEYE_NO_SANDBOX=1 turns off the headless browser sandbox for screenshots. don't.

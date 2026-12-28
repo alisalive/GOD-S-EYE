@@ -1,0 +1,38 @@
+[package]
+name = "godseye"
+version = "3.0.0"
+edition = "2021"
+description = "GOD'S EYE v3 — web exposure assessment (Rust). For authorized security testing only."
+license = "MIT"
+rust-version = "1.80"
+
+[[bin]]
+name = "godseye"
+path = "src/main.rs"
+
+[lib]
+name = "godseye"
+path = "src/lib.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "io-util", "sync", "process"] }
+ureq = { version = "2.12", features = ["tls"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rustls-pki-types = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+serde_yaml = "0.9"
+regex = "1"
+clap = { version = "4", features = ["derive"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+base64 = "0.22"
+sha2 = "0.11"
+rand = "0.8"
+percent-encoding = "2"
+url = "2"
+dns-lookup = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

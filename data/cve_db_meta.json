@@ -1,0 +1,11 @@
+{
+  "source": "Curated snapshot carried over from gods_eye/cve.py (original GOD'S EYE data) with vendor advisory references",
+  "snapshot_date": "2026-12-28",
+  "verification": "Version ranges are matched with PEP 440 / numeric-tuple comparison. A version match is a lead, not proof: distro backports can patch a CVE without changing the version string. Confirm against NVD/OSV and the vendor advisory before exploiting.",
+  "update": "Use --cve-db <file.json> to overlay additional entries (same schema as data/cve_db.json: cve_id, technology, affected_versions, fixed_version, severity, cvss_score, description, reference_url).",
+  "references": [
+    "https://nvd.nist.gov/",
+    "https://osv.dev/",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "target": "127.0.0.1",
+  "mode": "pentest",
+  "elapsed_secs": 0,
+  "findings": [],
+  "recon_data": {
+    "open_ports": [],
+    "web": [],
+    "stealth": false,
+    "emails": [],
+    "technologies": [],
+    "screenshots": [],
+    "gods_eye_used": false,
+    "hostnames": [],
+    "shodan": null,
+    "real_ips": []
+  },
+  "cve_data": {
+    "cves": [],
+    "total": 0
+  },
+  "opsec_tracker_data": {
+    "score": 0,
+    "rating": "",
+    "events": []
+  },
+  "default_creds_data": {
+    "checked": 0,
+    "vulnerable": []
+  },
+  "dirbrute_data": {
+    "results": [],
+    "total": 0,
+    "wordlist_size": 0
+  },
+  "msf_data": {
+    "modules": [],
+    "total": 0
+  },
+  "notes": []
+}

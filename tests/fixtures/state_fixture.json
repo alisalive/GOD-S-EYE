@@ -1,0 +1,229 @@
+{
+  "target": "example.com",
+  "mode": "redteam",
+  "elapsed_secs": 65,
+  "findings": [
+    {
+      "title": "Possible SQL injection: id parameter",
+      "severity": "critical",
+      "description": "SQL error triggered at http://example.com/?id=1'",
+      "evidence": "Payload: ' | Pattern: sql syntax",
+      "mitre_tactic": "Initial Access",
+      "mitre_technique": "T1190 - Exploit Public-Facing Application",
+      "remediation": "Use parameterized queries / prepared statements.",
+      "cvss": 9.8,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:00.123456",
+      "msf_module": "auxiliary/scanner/http/blind_sql_query"
+    },
+    {
+      "title": "CVE-2024-27956: WordPress vulnerability",
+      "severity": "critical",
+      "description": "WordPress < 6.5.3 SQL injection via WP_Query when untrusted meta queries reach the DB layer.",
+      "evidence": "Detected version matches affected range: < 6.5.3",
+      "mitre_tactic": "Initial Access",
+      "mitre_technique": "T1190 - Exploit Public-Facing Application",
+      "remediation": "Upgrade WordPress to version 6.5.3 or later.",
+      "cvss": 9.9,
+      "phase": "recon",
+      "timestamp": "2026-12-28T10:00:01.000000",
+      "msf_module": ""
+    },
+    {
+      "title": "Missing security header: Content-Security-Policy",
+      "severity": "high",
+      "description": "Content-Security-Policy is absent on http://example.com. Purpose: XSS/injection policy.",
+      "evidence": "Header not present in HTTP response from http://example.com",
+      "mitre_tactic": "Initial Access",
+      "mitre_technique": "T1190 - Exploit Public-Facing Application",
+      "remediation": "Add a Content-Security-Policy header to restrict resource loading. Example: Content-Security-Policy: default-src 'self'",
+      "cvss": 0.0,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:02.500000",
+      "msf_module": ""
+    },
+    {
+      "title": "Outdated library: jQuery 2.2.4 (CVE-2020-11022 XSS via HTML parsing)",
+      "severity": "high",
+      "description": "Detected version 2.2.4 of jQuery is below 3.5.0. Known vulnerability: CVE-2020-11022 XSS via HTML parsing.",
+      "evidence": "Detected version: 2.2.4 | Vulnerable range: < 3.5.0 | CVE reference: CVE-2020-11022 XSS via HTML parsing",
+      "mitre_tactic": "Initial Access",
+      "mitre_technique": "T1190 - Exploit Public-Facing Application",
+      "remediation": "Upgrade jQuery to 3.5.0 or later. Check the project's official changelog for migration notes.",
+      "cvss": 0.0,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:03.000000",
+      "msf_module": ""
+    },
+    {
+      "title": "JWT: Weak HS256 Secret ('secret')",
+      "severity": "critical",
+      "description": "JWT token signed with weak secret 'secret'. Attacker can forge tokens for any user.",
+      "evidence": "Source: Authorization header @ http://example.com/ | Secret cracked: secret | Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0....",
+      "mitre_tactic": "Credential Access",
+      "mitre_technique": "T1550.001 - Application Access Token",
+      "remediation": "Use a cryptographically random secret of at least 256 bits. Consider switching to RS256 (asymmetric signing).",
+      "cvss": 9.1,
+      "phase": "jwt",
+      "timestamp": "2026-12-28T10:00:04.000000",
+      "msf_module": ""
+    },
+    {
+      "title": "Session cookie missing HttpOnly flag: sessionid",
+      "severity": "medium",
+      "description": "The 'sessionid' cookie does not carry the HttpOnly flag. JavaScript running in the page can read it, enabling session hijacking via XSS.",
+      "evidence": "Set-Cookie: sessionid=abc; Path=/; Secure; SameSite=Lax",
+      "mitre_tactic": "Credential Access",
+      "mitre_technique": "T1539 - Steal Web Session Cookie",
+      "remediation": "Set the HttpOnly attribute: Set-Cookie: sessionid=...; HttpOnly; Secure; SameSite=Lax",
+      "cvss": 0.0,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:05.000000",
+      "msf_module": ""
+    },
+    {
+      "title": "Default Credentials: HTTP on port 8080 (admin:****)",
+      "severity": "critical",
+      "description": "Service HTTP on port 8080 accepts default credentials (username: admin). Immediate remediation required.",
+      "evidence": "Successful login with admin:**** on example.com:8080",
+      "mitre_tactic": "Initial Access",
+      "mitre_technique": "T1078 - Valid Accounts",
+      "remediation": "Change default credentials on HTTP service immediately. Enforce strong password policy and disable anonymous/default accounts.",
+      "cvss": 9.8,
+      "phase": "default_creds",
+      "timestamp": "2026-12-28T10:00:06.000000",
+      "msf_module": "auxiliary/scanner/http/http_login"
+    },
+    {
+      "title": "Missing security header: Permissions-Policy",
+      "severity": "low",
+      "description": "Permissions-Policy is absent on http://example.com. Purpose: Feature policy.",
+      "evidence": "Header not present in HTTP response from http://example.com",
+      "mitre_tactic": "Initial Access",
+      "mitre_technique": "T1190 - Exploit Public-Facing Application",
+      "remediation": "Add Permissions-Policy header to restrict access to browser features like camera, microphone, and geolocation.",
+      "cvss": 0.0,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:07.000000",
+      "msf_module": ""
+    },
+    {
+      "title": "Informational endpoint: /robots.txt",
+      "severity": "info",
+      "description": "Standard public path accessible: http://example.com/robots.txt",
+      "evidence": "HTTP 200 | Content-Type: text/plain | Body: 42 bytes | canary: 31B | homepage: 540B",
+      "mitre_tactic": "Discovery",
+      "mitre_technique": "T1083 - File and Directory Discovery",
+      "remediation": "Ensure no sensitive data is disclosed in this file.",
+      "cvss": 0.0,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:08.000000",
+      "msf_module": ""
+    },
+    {
+      "title": "<script>alert(\"xss\")</script>",
+      "severity": "high",
+      "description": "XSS test <img src=x onerror=alert(1)> & \"quotes\"",
+      "evidence": "<body onload=alert(1)>",
+      "mitre_tactic": "",
+      "mitre_technique": "",
+      "remediation": "",
+      "cvss": 6.1,
+      "phase": "web",
+      "timestamp": "2026-12-28T10:00:09.000000",
+      "msf_module": ""
+    }
+  ],
+  "recon_data": {
+    "open_ports": [
+      [22, {"service": "SSH", "banner": "SSH-2.0-OpenSSH_9.0"}],
+      [80, {"service": "HTTP", "banner": ""}],
+      [443, {"service": "HTTPS", "banner": ""}],
+      [6379, {"service": "Redis", "banner": "-NOAUTH Authentication required."}]
+    ],
+    "web": [
+      [80, {"url": "http://example.com", "status_code": 200, "server": "nginx", "technologies": ["Nginx"], "technologies_detailed": [], "waf": null, "waf_results": [], "headers": [], "error": null, "cves": [], "vulns": [], "crawl_urls": [], "title": "Example"}]
+    ],
+    "stealth": false,
+    "emails": ["admin@example.com", "contact@example.com", "sales@example.com", "support@example.com", "team@example.com", "hello@example.com", "jobs@example.com"],
+    "technologies": [
+      {"name": "Nginx", "version": "1.24.0", "confidence": "high", "category": "Server", "evidence": "Server: nginx/1.24.0"},
+      {"name": "jQuery", "version": "2.2.4", "confidence": "high", "category": "Library", "evidence": "jquery-2.2.4.js in asset path"},
+      {"name": "WordPress", "version": "6.4.2", "confidence": "high", "category": "CMS", "evidence": "/wp-content/ in HTML"},
+      {"name": "Cloudflare", "version": "", "confidence": "medium", "category": "CDN", "evidence": "CF-Ray header"}
+    ],
+    "screenshots": [
+      ["80", {"url": "http://example.com", "path": "reports/screenshots/screenshot_http_example.com.png", "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==", "error": null}],
+      ["443", {"url": "https://example.com", "path": null, "base64": null, "error": "browser did not produce a screenshot"}]
+    ],
+    "subdomains": {
+      "domain": "example.com",
+      "found": [
+        {"fqdn": "www.example.com", "ips": ["93.184.216.34"], "found": true},
+        {"fqdn": "api.example.com", "ips": ["93.184.216.35"], "found": true}
+      ],
+      "total_checked": 616
+    },
+    "gods_eye_used": true,
+    "hostnames": [],
+    "shodan": null,
+    "real_ips": [
+      {"ip": "203.0.113.10", "method": "SPF record", "confidence": "confirmed", "country": "US", "last_seen": "2026-12-01", "verified": true},
+      {"ip": "203.0.113.11", "method": "DNS history", "confidence": "medium", "country": "", "last_seen": "-", "verified": false},
+      {"ip": "203.0.113.12", "method": "SSL SAN", "confidence": "weird", "country": "DE", "last_seen": "2026-11-30", "verified": false}
+    ]
+  },
+  "cve_data": {
+    "cves": [
+      {"cve_id": "CVE-2024-27956", "technology": "WordPress", "severity": "CRITICAL", "cvss_score": 9.9, "description": "WordPress < 6.5.3 SQL injection via WP_Query when untrusted meta queries reach the DB layer.", "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27956", "affected_versions": "< 6.5.3", "fixed_version": "6.5.3"},
+      {"cve_id": "CVE-2020-11022", "technology": "jQuery", "severity": "MEDIUM", "cvss_score": 6.1, "description": "jQuery < 3.5.0 XSS in regex used for selectors when HTML is passed to DOM manipulation methods.", "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022", "affected_versions": "< 3.5.0", "fixed_version": "3.5.0"}
+    ],
+    "total": 2
+  },
+  "opsec_tracker_data": {
+    "score": 55,
+    "rating": "NOISY",
+    "events": [
+      {"type": "bonus", "key": "stealth_mode", "label": "Stealth mode active", "delta": 20, "score_after": 120, "timestamp": 0.1},
+      {"type": "deduction", "key": "port_scan", "label": "Port scan performed", "delta": -15, "score_after": 105, "timestamp": 0.5},
+      {"type": "deduction", "key": "sqli_test", "label": "SQL injection probe", "delta": -20, "score_after": 85, "timestamp": 1.234},
+      {"type": "deduction", "key": "waf_bypass", "label": "WAF bypass attempts", "delta": -25, "score_after": 60, "timestamp": 2.0},
+      {"type": "deduction", "key": "screenshot", "label": "Browser-based screenshots", "delta": -5, "score_after": 55, "timestamp": 3.5}
+    ]
+  },
+  "default_creds_data": {
+    "checked": 2,
+    "vulnerable": [
+      {"port": 8080, "service": "http", "username": "admin", "password": "****"},
+      {"port": 21, "service": "ftp", "username": "anonymous", "password": "(empty)"}
+    ]
+  },
+  "dirbrute_data": {
+    "results": [
+      ["80", [
+        {"path": "/admin", "url": "http://example.com/admin", "status": 200, "content_length": "1234", "redirect": ""},
+        {"path": "/.env", "url": "http://example.com/.env", "status": 403, "content_length": "?", "redirect": ""},
+        {"path": "/old", "url": "http://example.com/old", "status": 301, "content_length": "0", "redirect": "/new"}
+      ]]
+    ],
+    "total": 3,
+    "wordlist_size": 315
+  },
+  "msf_data": {
+    "modules": [
+      ["auxiliary/scanner/http/blind_sql_query", ["Possible SQL injection: id parameter"]],
+      ["auxiliary/scanner/http/http_login", ["Default Credentials: HTTP on port 8080 (admin:****)"]]
+    ],
+    "total": 2
+  },
+  "notes": [
+    "[10:00:00] Recon complete: 4 open ports, 1 web services",
+    "[10:00:05] Web analysis complete on 1 ports",
+    "[10:00:10] <b>note</b> with \"quotes\" & ampersand"
+  ],
+  "ai": {
+    "analysis": "Executive summary line 1\nLine 2 with <b>html</b> & stuff\nLine 3",
+    "tokens_used": 1234,
+    "model": "claude-sonnet-4-6"
+  }
+}

@@ -1,0 +1,1572 @@
+[
+ {
+  "cve_id": "CVE-2024-27956",
+  "technology": "WordPress",
+  "affected_versions": "< 6.5.3",
+  "fixed_version": "6.5.3",
+  "severity": "CRITICAL",
+  "cvss_score": 9.9,
+  "description": "WordPress < 6.5.3 SQL injection via WP_Query when untrusted meta queries reach the DB layer.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27956"
+ },
+ {
+  "cve_id": "CVE-2024-6386",
+  "technology": "WordPress",
+  "affected_versions": "< 6.6.1",
+  "fixed_version": "6.6.1",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "WordPress < 6.6.1 SSRF via wp_remote_get() allows authenticated attackers to reach internal resources.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6386"
+ },
+ {
+  "cve_id": "CVE-2024-4439",
+  "technology": "WordPress",
+  "affected_versions": "< 6.5.2",
+  "fixed_version": "6.5.2",
+  "severity": "MEDIUM",
+  "cvss_score": 6.4,
+  "description": "WordPress < 6.5.2 stored XSS in Avatar block via crafted user display name.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4439"
+ },
+ {
+  "cve_id": "CVE-2023-5692",
+  "technology": "WordPress",
+  "affected_versions": "< 6.4.2",
+  "fixed_version": "6.4.2",
+  "severity": "MEDIUM",
+  "cvss_score": 4.3,
+  "description": "WordPress < 6.4.2 directory traversal in WP_HTML_Token class.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5692"
+ },
+ {
+  "cve_id": "CVE-2023-2745",
+  "technology": "WordPress",
+  "affected_versions": "< 6.2.1",
+  "fixed_version": "6.2.1",
+  "severity": "MEDIUM",
+  "cvss_score": 5.4,
+  "description": "WordPress < 6.2.1 path traversal in wp_get_webp_info() allows reading arbitrary files.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2745"
+ },
+ {
+  "cve_id": "CVE-2022-3590",
+  "technology": "WordPress",
+  "affected_versions": "< 6.0.3",
+  "fixed_version": "6.0.3",
+  "severity": "MEDIUM",
+  "cvss_score": 5.9,
+  "description": "WordPress < 6.0.3 SSRF in pingback functionality can reach internal services.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3590"
+ },
+ {
+  "cve_id": "CVE-2022-21663",
+  "technology": "WordPress",
+  "affected_versions": "< 5.8.3",
+  "fixed_version": "5.8.3",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "WordPress < 5.8.3 SQL injection via WP_Meta_Query allows authenticated users to inject SQL.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21663"
+ },
+ {
+  "cve_id": "CVE-2022-21664",
+  "technology": "WordPress",
+  "affected_versions": "< 5.8.3",
+  "fixed_version": "5.8.3",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "WordPress < 5.8.3 SQL injection via WP_Query allows unauthenticated SQL injection.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21664"
+ },
+ {
+  "cve_id": "CVE-2021-29447",
+  "technology": "WordPress",
+  "affected_versions": "< 5.7.1",
+  "fixed_version": "5.7.1",
+  "severity": "HIGH",
+  "cvss_score": 7.1,
+  "description": "WordPress < 5.7.1 XXE via crafted media upload allows reading server-side files.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-29447"
+ },
+ {
+  "cve_id": "CVE-2021-29450",
+  "technology": "WordPress",
+  "affected_versions": "< 5.7.1",
+  "fixed_version": "5.7.1",
+  "severity": "MEDIUM",
+  "cvss_score": 6.5,
+  "description": "WordPress < 5.7.1 password-protected post content exposed via REST API.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-29450"
+ },
+ {
+  "cve_id": "CVE-2020-28032",
+  "technology": "WordPress",
+  "affected_versions": "< 5.5.2",
+  "fixed_version": "5.5.2",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "WordPress < 5.5.2 deserialization of untrusted data via PHPMailer attachment allows RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-28032"
+ },
+ {
+  "cve_id": "CVE-2019-17671",
+  "technology": "WordPress",
+  "affected_versions": "< 5.2.4",
+  "fixed_version": "5.2.4",
+  "severity": "MEDIUM",
+  "cvss_score": 5.3,
+  "description": "WordPress < 5.2.4 unauthenticated information disclosure via posts with 'draft' status.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-17671"
+ },
+ {
+  "cve_id": "CVE-2019-9787",
+  "technology": "WordPress",
+  "affected_versions": "< 5.1.1",
+  "fixed_version": "5.1.1",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "WordPress < 5.1.1 CSRF bypass via crafted comment that triggers admin actions.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9787"
+ },
+ {
+  "cve_id": "CVE-2019-8943",
+  "technology": "WordPress",
+  "affected_versions": "< 5.0.3",
+  "fixed_version": "5.0.3",
+  "severity": "MEDIUM",
+  "cvss_score": 6.5,
+  "description": "WordPress < 5.0.3 path traversal in post meta allows overwriting arbitrary files.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-8943"
+ },
+ {
+  "cve_id": "CVE-2018-20147",
+  "technology": "WordPress",
+  "affected_versions": "< 5.0.1",
+  "fixed_version": "5.0.1",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "WordPress < 5.0.1 author privilege escalation via crafted post meta manipulation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-20147"
+ },
+ {
+  "cve_id": "CVE-2017-9066",
+  "technology": "WordPress",
+  "affected_versions": "< 4.7.5",
+  "fixed_version": "4.7.5",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "WordPress < 4.7.5 SSRF via crafted URL in post to HTTP API allows reaching internal services.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9066"
+ },
+ {
+  "cve_id": "CVE-2017-5611",
+  "technology": "WordPress",
+  "affected_versions": "< 4.7.2",
+  "fixed_version": "4.7.2",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "WordPress < 4.7.2 SQL injection via WP_Query taxonomy terms in the posts list table.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5611"
+ },
+ {
+  "cve_id": "CVE-2016-6897",
+  "technology": "WordPress",
+  "affected_versions": "< 4.6.1",
+  "fixed_version": "4.6.1",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "WordPress < 4.6.1 open redirect via crafted URL in admin dashboard.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6897"
+ },
+ {
+  "cve_id": "CVE-2015-5714",
+  "technology": "WordPress",
+  "affected_versions": "< 4.3.1",
+  "fixed_version": "4.3.1",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "WordPress < 4.3.1 XSS in post titles via crafted content containing shortcodes.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5714"
+ },
+ {
+  "cve_id": "CVE-2014-0166",
+  "technology": "WordPress",
+  "affected_versions": "< 3.7.2",
+  "fixed_version": "3.7.2",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "WordPress < 3.7.2 authentication bypass via forged authentication cookie.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-0166"
+ },
+ {
+  "cve_id": "CVE-2020-11023",
+  "technology": "jQuery",
+  "affected_versions": "< 3.5.0",
+  "fixed_version": "3.5.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "jQuery < 3.5.0 XSS via passing HTML containing <option> elements from untrusted sources.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023"
+ },
+ {
+  "cve_id": "CVE-2020-11022",
+  "technology": "jQuery",
+  "affected_versions": "< 3.5.0",
+  "fixed_version": "3.5.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "jQuery < 3.5.0 XSS in regex used for selectors when HTML is passed to DOM manipulation methods.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022"
+ },
+ {
+  "cve_id": "CVE-2019-11358",
+  "technology": "jQuery",
+  "affected_versions": "< 3.4.0",
+  "fixed_version": "3.4.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "jQuery < 3.4.0 prototype pollution via Object.assign when extending deep objects.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11358"
+ },
+ {
+  "cve_id": "CVE-2015-9251",
+  "technology": "jQuery",
+  "affected_versions": "< 3.0.0",
+  "fixed_version": "3.0.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "jQuery < 3.0.0 XSS when a cross-domain ajax request is performed with JSONP.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-9251"
+ },
+ {
+  "cve_id": "CVE-2012-6708",
+  "technology": "jQuery",
+  "affected_versions": "< 1.9.0",
+  "fixed_version": "1.9.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "jQuery < 1.9.0 XSS via crafted location.hash value passed to a selector.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2012-6708"
+ },
+ {
+  "cve_id": "CVE-2011-4969",
+  "technology": "jQuery",
+  "affected_versions": "< 1.6.3",
+  "fixed_version": "1.6.3",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "jQuery < 1.6.3 XSS via crafted data- attribute value on a DOM element.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2011-4969"
+ },
+ {
+  "cve_id": "CVE-2021-41773",
+  "technology": "Apache",
+  "affected_versions": ">= 2.4.49, < 2.4.50",
+  "fixed_version": "2.4.50",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Apache 2.4.49 path traversal and RCE via %2e%2e/ encoding — actively exploited in the wild.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773"
+ },
+ {
+  "cve_id": "CVE-2021-42013",
+  "technology": "Apache",
+  "affected_versions": ">= 2.4.49, < 2.4.51",
+  "fixed_version": "2.4.51",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Apache 2.4.49-2.4.50 incomplete fix for CVE-2021-41773, path traversal still exploitable.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"
+ },
+ {
+  "cve_id": "CVE-2021-40438",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.48",
+  "fixed_version": "2.4.48",
+  "severity": "CRITICAL",
+  "cvss_score": 9.0,
+  "description": "Apache < 2.4.48 SSRF in mod_proxy via crafted request URI allows backend request forgery.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-40438"
+ },
+ {
+  "cve_id": "CVE-2021-26691",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.48",
+  "fixed_version": "2.4.48",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Apache < 2.4.48 mod_session heap overflow via session data exceeding SessionMaxAge limit.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26691"
+ },
+ {
+  "cve_id": "CVE-2024-27316",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.59",
+  "fixed_version": "2.4.59",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Apache < 2.4.59 HTTP/2 CONTINUATION flood causes DoS by exhausting server memory.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27316"
+ },
+ {
+  "cve_id": "CVE-2024-38474",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.62",
+  "fixed_version": "2.4.62",
+  "severity": "HIGH",
+  "cvss_score": 9.1,
+  "description": "Apache < 2.4.62 source code disclosure via substitution encoding in mod_rewrite.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
+ },
+ {
+  "cve_id": "CVE-2024-39884",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.62",
+  "fixed_version": "2.4.62",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Apache < 2.4.62 source code disclosure of local content via content-type configuration fallback.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39884"
+ },
+ {
+  "cve_id": "CVE-2023-25690",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.56",
+  "fixed_version": "2.4.56",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Apache < 2.4.56 HTTP request splitting via crafted request URI with mod_proxy.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25690"
+ },
+ {
+  "cve_id": "CVE-2022-31813",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.55",
+  "fixed_version": "2.4.55",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Apache < 2.4.55 X-Forwarded-For header inconsistency allows authentication bypass.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31813"
+ },
+ {
+  "cve_id": "CVE-2020-9490",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.44",
+  "fixed_version": "2.4.44",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Apache < 2.4.44 push diary cache poisoning via crafted HTTP/2 request header.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-9490"
+ },
+ {
+  "cve_id": "CVE-2019-10082",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.41",
+  "fixed_version": "2.4.41",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "Apache < 2.4.41 mod_http2 read-after-free on a closed connection.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-10082"
+ },
+ {
+  "cve_id": "CVE-2019-0211",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.39",
+  "fixed_version": "2.4.39",
+  "severity": "HIGH",
+  "cvss_score": 7.8,
+  "description": "Apache < 2.4.39 local privilege escalation via MPM event/worker/prefork — from worker to root.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-0211"
+ },
+ {
+  "cve_id": "CVE-2017-9788",
+  "technology": "Apache",
+  "affected_versions": "< 2.2.34",
+  "fixed_version": "2.2.34",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "Apache < 2.2.34 mod_auth_digest memory problems on uninitialised or invalid nonce values — RCE possible.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9788"
+ },
+ {
+  "cve_id": "CVE-2017-7679",
+  "technology": "Apache",
+  "affected_versions": "< 2.2.33",
+  "fixed_version": "2.2.33",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Apache < 2.2.33 mod_mime buffer overread via crafted Content-Type response header.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7679"
+ },
+ {
+  "cve_id": "CVE-2014-0226",
+  "technology": "Apache",
+  "affected_versions": "< 2.4.10",
+  "fixed_version": "2.4.10",
+  "severity": "MEDIUM",
+  "cvss_score": 6.8,
+  "description": "Apache < 2.4.10 mod_status race condition allows heap buffer overflow via crafted requests.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-0226"
+ },
+ {
+  "cve_id": "CVE-2021-23017",
+  "technology": "Nginx",
+  "affected_versions": "< 1.21.0",
+  "fixed_version": "1.21.0",
+  "severity": "HIGH",
+  "cvss_score": 7.7,
+  "description": "Nginx resolver 1-byte memory overwrite via crafted DNS response — potential RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23017"
+ },
+ {
+  "cve_id": "CVE-2022-41741",
+  "technology": "Nginx",
+  "affected_versions": "< 1.23.2",
+  "fixed_version": "1.23.2",
+  "severity": "HIGH",
+  "cvss_score": 7.1,
+  "description": "Nginx ngx_http_mp4_module heap memory corruption via crafted mp4 file.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41741"
+ },
+ {
+  "cve_id": "CVE-2024-7347",
+  "technology": "Nginx",
+  "affected_versions": "< 1.27.1",
+  "fixed_version": "1.27.1",
+  "severity": "MEDIUM",
+  "cvss_score": 4.7,
+  "description": "Nginx ngx_http_mp4_module worker crash via specially crafted mp4 file.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7347"
+ },
+ {
+  "cve_id": "CVE-2019-9511",
+  "technology": "Nginx",
+  "affected_versions": "< 1.17.3",
+  "fixed_version": "1.17.3",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "HTTP/2 Data Dribble attack causes excessive CPU usage in Nginx — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9511"
+ },
+ {
+  "cve_id": "CVE-2019-9516",
+  "technology": "Nginx",
+  "affected_versions": "< 1.17.3",
+  "fixed_version": "1.17.3",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "HTTP/2 0-Length Headers Leak causes excessive memory usage in Nginx — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9516"
+ },
+ {
+  "cve_id": "CVE-2018-16843",
+  "technology": "Nginx",
+  "affected_versions": "< 1.15.6",
+  "fixed_version": "1.15.6",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Nginx < 1.15.6 HTTP/2 implementation causes excessive memory consumption — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-16843"
+ },
+ {
+  "cve_id": "CVE-2017-7529",
+  "technology": "Nginx",
+  "affected_versions": "< 1.13.3",
+  "fixed_version": "1.13.3",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Nginx < 1.13.3 integer overflow in range filter allows information disclosure via crafted request.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7529"
+ },
+ {
+  "cve_id": "CVE-2016-4450",
+  "technology": "Nginx",
+  "affected_versions": "< 1.11.1",
+  "fixed_version": "1.11.1",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Nginx < 1.11.1 NULL pointer deref when writing client request body to temp file — worker crash.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-4450"
+ },
+ {
+  "cve_id": "CVE-2014-3616",
+  "technology": "Nginx",
+  "affected_versions": "< 1.7.4",
+  "fixed_version": "1.7.4",
+  "severity": "MEDIUM",
+  "cvss_score": 5.9,
+  "description": "Nginx < 1.7.4 virtual host confusion allows SSL session reuse across different virtual hosts.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3616"
+ },
+ {
+  "cve_id": "CVE-2013-4547",
+  "technology": "Nginx",
+  "affected_versions": "< 1.5.7",
+  "fixed_version": "1.5.7",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "Nginx < 1.5.7 crafted URI string bypasses access restrictions via uninitialized memory read.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4547"
+ },
+ {
+  "cve_id": "CVE-2024-4577",
+  "technology": "PHP",
+  "affected_versions": "< 8.3.8",
+  "fixed_version": "8.3.8",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "PHP < 8.3.8 CGI argument injection via Windows Unicode Best-Fit mapping — unauthenticated RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4577"
+ },
+ {
+  "cve_id": "CVE-2024-8926",
+  "technology": "PHP",
+  "affected_versions": "< 8.3.12",
+  "fixed_version": "8.3.12",
+  "severity": "HIGH",
+  "cvss_score": 8.1,
+  "description": "PHP < 8.3.12 command injection in proc_open() via bypass_shell on Windows.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8926"
+ },
+ {
+  "cve_id": "CVE-2024-2961",
+  "technology": "PHP",
+  "affected_versions": "< 8.3.4",
+  "fixed_version": "8.3.4",
+  "severity": "HIGH",
+  "cvss_score": 7.3,
+  "description": "PHP < 8.3.4 buffer overflow in iconv() ISO-2022-CN-EXT encoding leads to RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-2961"
+ },
+ {
+  "cve_id": "CVE-2023-3824",
+  "technology": "PHP",
+  "affected_versions": "< 8.2.9",
+  "fixed_version": "8.2.9",
+  "severity": "CRITICAL",
+  "cvss_score": 9.4,
+  "description": "PHP < 8.2.9 stack buffer overflow in phar file parsing can lead to RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3824"
+ },
+ {
+  "cve_id": "CVE-2023-3823",
+  "technology": "PHP",
+  "affected_versions": "< 8.1.22",
+  "fixed_version": "8.1.22",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "PHP < 8.1.22 XXE in libxml2 integration allows reading arbitrary files via external entities.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3823"
+ },
+ {
+  "cve_id": "CVE-2023-0662",
+  "technology": "PHP",
+  "affected_versions": "< 8.2.3",
+  "fixed_version": "8.2.3",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "PHP < 8.2.3 multipart/form-data excessive parts causes quadratic time parsing — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0662"
+ },
+ {
+  "cve_id": "CVE-2022-31628",
+  "technology": "PHP",
+  "affected_versions": "< 8.1.12",
+  "fixed_version": "8.1.12",
+  "severity": "HIGH",
+  "cvss_score": 7.8,
+  "description": "PHP < 8.1.12 phar wrapper does not sanitize path names allowing phar archive manipulation — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31628"
+ },
+ {
+  "cve_id": "CVE-2022-31629",
+  "technology": "PHP",
+  "affected_versions": "< 8.1.12",
+  "fixed_version": "8.1.12",
+  "severity": "MEDIUM",
+  "cvss_score": 6.5,
+  "description": "PHP < 8.1.12 incorrect cookie injection via a newline character in the cookie name.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31629"
+ },
+ {
+  "cve_id": "CVE-2021-21703",
+  "technology": "PHP",
+  "affected_versions": "< 8.0.12",
+  "fixed_version": "8.0.12",
+  "severity": "HIGH",
+  "cvss_score": 7.0,
+  "description": "PHP-FPM < 8.0.12 local privilege escalation via race condition in shared memory.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21703"
+ },
+ {
+  "cve_id": "CVE-2021-21708",
+  "technology": "PHP",
+  "affected_versions": "< 8.1.0",
+  "fixed_version": "8.1.0",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "PHP < 8.1.0 use-after-free in match expression leads to memory corruption.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21708"
+ },
+ {
+  "cve_id": "CVE-2021-21707",
+  "technology": "PHP",
+  "affected_versions": "< 8.1.0",
+  "fixed_version": "8.1.0",
+  "severity": "MEDIUM",
+  "cvss_score": 5.3,
+  "description": "PHP < 8.1.0 special character mishandling in SimpleXML leads to information disclosure.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21707"
+ },
+ {
+  "cve_id": "CVE-2020-7069",
+  "technology": "PHP",
+  "affected_versions": "< 7.4.11",
+  "fixed_version": "7.4.11",
+  "severity": "MEDIUM",
+  "cvss_score": 6.5,
+  "description": "PHP < 7.4.11 openssl_encrypt() returns wrong ciphertext/tag in CBC mode — crypto flaw.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-7069"
+ },
+ {
+  "cve_id": "CVE-2020-7068",
+  "technology": "PHP",
+  "affected_versions": "< 7.4.10",
+  "fixed_version": "7.4.10",
+  "severity": "LOW",
+  "cvss_score": 3.6,
+  "description": "PHP < 7.4.10 use-after-free in phar_get_entry_data().",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-7068"
+ },
+ {
+  "cve_id": "CVE-2019-11043",
+  "technology": "PHP",
+  "affected_versions": "< 7.3.11",
+  "fixed_version": "7.3.11",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "PHP < 7.3.11 + nginx RCE via php-fpm underflow in fpm_main.c — no authentication required.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11043"
+ },
+ {
+  "cve_id": "CVE-2019-11034",
+  "technology": "PHP",
+  "affected_versions": "< 7.3.5",
+  "fixed_version": "7.3.5",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "PHP < 7.3.5 heap buffer overflow in exif_process_IFD_in_MAKERNOTE — possible RCE via image.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11034"
+ },
+ {
+  "cve_id": "CVE-2018-19518",
+  "technology": "PHP",
+  "affected_versions": "< 7.3.0",
+  "fixed_version": "7.3.0",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "PHP < 7.3.0 RCE via imap_open() when attacker controls the mailbox parameter on Linux.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-19518"
+ },
+ {
+  "cve_id": "CVE-2018-7584",
+  "technology": "PHP",
+  "affected_versions": "< 7.2.4",
+  "fixed_version": "7.2.4",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "PHP < 7.2.4 stack buffer overflow in FastCGI SAPI via crafted HTTP request.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7584"
+ },
+ {
+  "cve_id": "CVE-2017-11143",
+  "technology": "PHP",
+  "affected_versions": "< 7.1.9",
+  "fixed_version": "7.1.9",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "PHP < 7.1.9 invalid free in wddx_deserialize() leads to arbitrary code execution.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-11143"
+ },
+ {
+  "cve_id": "CVE-2016-7124",
+  "technology": "PHP",
+  "affected_versions": "< 7.0.10",
+  "fixed_version": "7.0.10",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "PHP < 7.0.10 crafted serialized string bypasses __wakeup allowing arbitrary code execution.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7124"
+ },
+ {
+  "cve_id": "CVE-2015-8994",
+  "technology": "PHP",
+  "affected_versions": "< 5.6.30",
+  "fixed_version": "5.6.30",
+  "severity": "HIGH",
+  "cvss_score": 8.1,
+  "description": "PHP < 5.6.30 race condition in SplFileObject allows privilege escalation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8994"
+ },
+ {
+  "cve_id": "CVE-2024-45230",
+  "technology": "Django",
+  "affected_versions": "< 4.2.16",
+  "fixed_version": "4.2.16",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Django < 4.2.16 DoS via crafted query parameters in urlize() and urlizetrunc().",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-45230"
+ },
+ {
+  "cve_id": "CVE-2024-38875",
+  "technology": "Django",
+  "affected_versions": "< 4.2.14",
+  "fixed_version": "4.2.14",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Django < 4.2.14 denial of service in urlize and urlizetrunc template filters.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38875"
+ },
+ {
+  "cve_id": "CVE-2024-39330",
+  "technology": "Django",
+  "affected_versions": "< 4.2.14",
+  "fixed_version": "4.2.14",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Django < 4.2.14 directory traversal in FileSystemStorage.save().",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39330"
+ },
+ {
+  "cve_id": "CVE-2023-43665",
+  "technology": "Django",
+  "affected_versions": "< 4.2.6",
+  "fixed_version": "4.2.6",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Django < 4.2.6 denial of service via crafted Decimal fields.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-43665"
+ },
+ {
+  "cve_id": "CVE-2023-36053",
+  "technology": "Django",
+  "affected_versions": "< 4.2.3",
+  "fixed_version": "4.2.3",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Django < 4.2.3 ReDoS in EmailValidator and URLValidator via crafted email/URL string.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-36053"
+ },
+ {
+  "cve_id": "CVE-2022-36359",
+  "technology": "Django",
+  "affected_versions": "< 4.0.7",
+  "fixed_version": "4.0.7",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "Django < 4.0.7 HTTP response header injection via FileResponse filename parameter.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-36359"
+ },
+ {
+  "cve_id": "CVE-2022-34265",
+  "technology": "Django",
+  "affected_versions": "< 4.0.6",
+  "fixed_version": "4.0.6",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Django < 4.0.6 SQL injection via Trunc(kind) and Extract(lookup_name) arguments.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-34265"
+ },
+ {
+  "cve_id": "CVE-2021-35042",
+  "technology": "Django",
+  "affected_versions": "< 3.2.5",
+  "fixed_version": "3.2.5",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Django < 3.2.5 SQL injection via QuerySet.order_by() with annotated column alias.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-35042"
+ },
+ {
+  "cve_id": "CVE-2019-14234",
+  "technology": "Django",
+  "affected_versions": "< 2.2.4",
+  "fixed_version": "2.2.4",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Django < 2.2.4 SQL injection via key and index lookups in JSONField/HStoreField.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-14234"
+ },
+ {
+  "cve_id": "CVE-2019-12308",
+  "technology": "Django",
+  "affected_versions": "< 2.2.2",
+  "fixed_version": "2.2.2",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Django < 2.2.2 XSS in AdminURLFieldWidget via crafted URL in the Django admin.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-12308"
+ },
+ {
+  "cve_id": "CVE-2021-3129",
+  "technology": "Laravel",
+  "affected_versions": "< 8.4.3",
+  "fixed_version": "8.4.3",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 8.4.3 RCE via Ignition debug page — log file manipulation via phar deserialization.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3129"
+ },
+ {
+  "cve_id": "CVE-2018-15133",
+  "technology": "Laravel",
+  "affected_versions": "< 5.6.30",
+  "fixed_version": "5.6.30",
+  "severity": "HIGH",
+  "cvss_score": 8.1,
+  "description": "Laravel < 5.6.30 RCE via crafted X-XSRF-TOKEN header deserialization (APP_KEY required).",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15133"
+ },
+ {
+  "cve_id": "CVE-2019-9081",
+  "technology": "Laravel",
+  "affected_versions": "< 5.8.8",
+  "fixed_version": "5.8.8",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 5.8.8 RCE via unserialize() of cookie or session data.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9081"
+ },
+ {
+  "cve_id": "CVE-2021-43617",
+  "technology": "Laravel",
+  "affected_versions": "< 8.75.0",
+  "fixed_version": "8.75.0",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 8.75.0 RCE via crafted Blade template if user-controlled input reaches Blade compilation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43617"
+ },
+ {
+  "cve_id": "CVE-2022-40734",
+  "technology": "Laravel",
+  "affected_versions": "< 9.26.0",
+  "fixed_version": "9.26.0",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 9.26.0 SQL injection via user-controlled input passed to whereIn() query builder.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-40734"
+ },
+ {
+  "cve_id": "CVE-2017-16894",
+  "technology": "Laravel",
+  "affected_versions": "< 5.5.10",
+  "fixed_version": "5.5.10",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Laravel < 5.5.10 information disclosure via debug mode exposes app secrets in error response.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-16894"
+ },
+ {
+  "cve_id": "CVE-2016-10077",
+  "technology": "Laravel",
+  "affected_versions": "< 5.3.0",
+  "fixed_version": "5.3.0",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 5.3.0 SSRF via crafted redirect URL in authentication callback.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10077"
+ },
+ {
+  "cve_id": "CVE-2015-8973",
+  "technology": "Laravel",
+  "affected_versions": "< 5.1.26",
+  "fixed_version": "5.1.26",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Laravel < 5.1.26 XSS via crafted error message rendered in the exception handler view.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8973"
+ },
+ {
+  "cve_id": "CVE-2014-2741",
+  "technology": "Laravel",
+  "affected_versions": "< 4.1.26",
+  "fixed_version": "4.1.26",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 4.1.26 mass assignment vulnerability allows overwriting protected model attributes.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2741"
+ },
+ {
+  "cve_id": "CVE-2013-4857",
+  "technology": "Laravel",
+  "affected_versions": "< 4.0.5",
+  "fixed_version": "4.0.5",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Laravel < 4.0.5 RCE via unserializable input in session data.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4857"
+ },
+ {
+  "cve_id": "CVE-2024-5535",
+  "technology": "OpenSSL",
+  "affected_versions": "< 3.3.2",
+  "fixed_version": "3.3.2",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "OpenSSL < 3.3.2 buffer over-read in SSL_select_next_proto via zero-length input.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5535"
+ },
+ {
+  "cve_id": "CVE-2023-0215",
+  "technology": "OpenSSL",
+  "affected_versions": "< 3.0.8",
+  "fixed_version": "3.0.8",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "OpenSSL < 3.0.8 use-after-free via BIO_new_NDEF() — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0215"
+ },
+ {
+  "cve_id": "CVE-2022-3786",
+  "technology": "OpenSSL",
+  "affected_versions": ">= 3.0.0, < 3.0.7",
+  "fixed_version": "3.0.7",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "OpenSSL 3.0.0-3.0.6 X.509 buffer overflow via crafted email address in certificate — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3786"
+ },
+ {
+  "cve_id": "CVE-2022-0778",
+  "technology": "OpenSSL",
+  "affected_versions": "< 3.0.2",
+  "fixed_version": "3.0.2",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "OpenSSL < 3.0.2 infinite loop in BN_mod_sqrt() via crafted certificate — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0778"
+ },
+ {
+  "cve_id": "CVE-2021-3449",
+  "technology": "OpenSSL",
+  "affected_versions": "< 1.1.1k",
+  "fixed_version": "1.1.1k",
+  "severity": "MEDIUM",
+  "cvss_score": 5.9,
+  "description": "OpenSSL < 1.1.1k NULL pointer deref in TLSv1.2 renegotiation via crafted ClientHello — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3449"
+ },
+ {
+  "cve_id": "CVE-2021-3450",
+  "technology": "OpenSSL",
+  "affected_versions": "< 1.1.1k",
+  "fixed_version": "1.1.1k",
+  "severity": "HIGH",
+  "cvss_score": 7.4,
+  "description": "OpenSSL < 1.1.1k CA certificate check bypass via X509_V_FLAG_X509_STRICT flag.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3450"
+ },
+ {
+  "cve_id": "CVE-2020-1971",
+  "technology": "OpenSSL",
+  "affected_versions": "< 1.1.1i",
+  "fixed_version": "1.1.1i",
+  "severity": "MEDIUM",
+  "cvss_score": 5.9,
+  "description": "OpenSSL < 1.1.1i NULL pointer deref in GENERAL_NAME_cmp() via crafted certificate — DoS.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-1971"
+ },
+ {
+  "cve_id": "CVE-2019-1559",
+  "technology": "OpenSSL",
+  "affected_versions": "< 1.0.2r",
+  "fixed_version": "1.0.2r",
+  "severity": "MEDIUM",
+  "cvss_score": 5.9,
+  "description": "OpenSSL < 1.0.2r 0-byte record padding oracle allows decryption of TLS sessions.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-1559"
+ },
+ {
+  "cve_id": "CVE-2016-2108",
+  "technology": "OpenSSL",
+  "affected_versions": "< 1.0.2h",
+  "fixed_version": "1.0.2h",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "OpenSSL < 1.0.2h ASN.1 encoder memory corruption allows RCE via crafted certificate.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-2108"
+ },
+ {
+  "cve_id": "CVE-2014-0160",
+  "technology": "OpenSSL",
+  "affected_versions": ">= 1.0.1, < 1.0.1g",
+  "fixed_version": "1.0.1g",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Heartbleed — OpenSSL 1.0.1-1.0.1f TLS heartbeat extension reads up to 64KB of server memory.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-0160"
+ },
+ {
+  "cve_id": "CVE-2024-21726",
+  "technology": "Joomla",
+  "affected_versions": "< 5.0.3",
+  "fixed_version": "5.0.3",
+  "severity": "HIGH",
+  "cvss_score": 7.2,
+  "description": "Joomla < 5.0.3 XSS in multiple core components due to inadequate content filtering.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21726"
+ },
+ {
+  "cve_id": "CVE-2023-23752",
+  "technology": "Joomla",
+  "affected_versions": "< 4.2.8",
+  "fixed_version": "4.2.8",
+  "severity": "MEDIUM",
+  "cvss_score": 5.3,
+  "description": "Joomla < 4.2.8 improper access check allows unauthorized info disclosure via web service endpoints.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-23752"
+ },
+ {
+  "cve_id": "CVE-2022-23795",
+  "technology": "Joomla",
+  "affected_versions": "< 4.2.0",
+  "fixed_version": "4.2.0",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 4.2.0 authentication bypass via crafted request to /api/index.php.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23795"
+ },
+ {
+  "cve_id": "CVE-2020-35616",
+  "technology": "Joomla",
+  "affected_versions": "< 3.9.23",
+  "fixed_version": "3.9.23",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 3.9.23 RCE via crafted page title triggering arbitrary PHP code execution.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-35616"
+ },
+ {
+  "cve_id": "CVE-2019-18674",
+  "technology": "Joomla",
+  "affected_versions": "< 3.9.13",
+  "fixed_version": "3.9.13",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Joomla < 3.9.13 XSS via crafted module XML during installation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-18674"
+ },
+ {
+  "cve_id": "CVE-2019-7744",
+  "technology": "Joomla",
+  "affected_versions": "< 3.9.3",
+  "fixed_version": "3.9.3",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 3.9.3 SQL injection via crafted query string in com_fields component.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-7744"
+ },
+ {
+  "cve_id": "CVE-2018-8045",
+  "technology": "Joomla",
+  "affected_versions": "< 3.8.6",
+  "fixed_version": "3.8.6",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 3.8.6 SQL injection via user timezone field in profile update.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8045"
+ },
+ {
+  "cve_id": "CVE-2017-8917",
+  "technology": "Joomla",
+  "affected_versions": "< 3.7.1",
+  "fixed_version": "3.7.1",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 3.7.1 SQL injection via com_fields component — no authentication required.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8917"
+ },
+ {
+  "cve_id": "CVE-2015-8769",
+  "technology": "Joomla",
+  "affected_versions": "< 3.4.7",
+  "fixed_version": "3.4.7",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 3.4.7 RCE via crafted session data leading to PHP object injection.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8769"
+ },
+ {
+  "cve_id": "CVE-2015-8562",
+  "technology": "Joomla",
+  "affected_versions": "< 3.4.6",
+  "fixed_version": "3.4.6",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Joomla < 3.4.6 PHP object injection via HTTP User-Agent header — massively exploited RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8562"
+ },
+ {
+  "cve_id": "CVE-2022-25277",
+  "technology": "Drupal",
+  "affected_versions": "< 9.3.19",
+  "fixed_version": "9.3.19",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupal < 9.3.19 RCE via malicious file upload if PHP is configured to not block certain extensions.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25277"
+ },
+ {
+  "cve_id": "CVE-2022-25271",
+  "technology": "Drupal",
+  "affected_versions": "< 9.3.6",
+  "fixed_version": "9.3.6",
+  "severity": "HIGH",
+  "cvss_score": 7.2,
+  "description": "Drupal < 9.3.6 access bypass in form API via crafted form data.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25271"
+ },
+ {
+  "cve_id": "CVE-2023-31250",
+  "technology": "Drupal",
+  "affected_versions": "< 10.1.0",
+  "fixed_version": "10.1.0",
+  "severity": "MEDIUM",
+  "cvss_score": 4.3,
+  "description": "Drupal < 10.1.0 access bypass allows unprivileged users to view certain content.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31250"
+ },
+ {
+  "cve_id": "CVE-2020-13671",
+  "technology": "Drupal",
+  "affected_versions": "< 9.0.8",
+  "fixed_version": "9.0.8",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupal < 9.0.8 RCE via unrestricted file upload — certain file extensions not blocked.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13671"
+ },
+ {
+  "cve_id": "CVE-2019-6340",
+  "technology": "Drupal",
+  "affected_versions": "< 8.6.10",
+  "fixed_version": "8.6.10",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupalgeddon 3 — Drupal < 8.6.10 RCE via REST API when RESTful Web Services enabled.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-6340"
+ },
+ {
+  "cve_id": "CVE-2018-7602",
+  "technology": "Drupal",
+  "affected_versions": "< 7.59",
+  "fixed_version": "7.59",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupalgeddon 2 followup — Drupal < 7.59 RCE via crafted request, variant of CVE-2018-7600.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7602"
+ },
+ {
+  "cve_id": "CVE-2018-7600",
+  "technology": "Drupal",
+  "affected_versions": "< 8.5.1",
+  "fixed_version": "8.5.1",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupalgeddon 2 — Drupal < 8.5.1 RCE via crafted request, no authentication required.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7600"
+ },
+ {
+  "cve_id": "CVE-2017-6381",
+  "technology": "Drupal",
+  "affected_versions": "< 8.3.4",
+  "fixed_version": "8.3.4",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupal < 8.3.4 RCE via crafted serialized data in Ajax request.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-6381"
+ },
+ {
+  "cve_id": "CVE-2014-3704",
+  "technology": "Drupal",
+  "affected_versions": "< 7.32",
+  "fixed_version": "7.32",
+  "severity": "CRITICAL",
+  "cvss_score": 7.5,
+  "description": "Drupalgeddon — Drupal < 7.32 SQL injection via crafted request to user login form.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3704"
+ },
+ {
+  "cve_id": "CVE-2012-4554",
+  "technology": "Drupal",
+  "affected_versions": "< 7.16",
+  "fixed_version": "7.16",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Drupal < 7.16 SSRF via OpenID module — allows making requests to arbitrary URLs.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2012-4554"
+ },
+ {
+  "cve_id": "CVE-2021-31166",
+  "technology": "IIS",
+  "affected_versions": "< 10.0.19041",
+  "fixed_version": "10.0.19041",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Windows IIS HTTP Protocol Stack RCE via crafted packet — wormable, no authentication.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-31166"
+ },
+ {
+  "cve_id": "CVE-2015-1635",
+  "technology": "IIS",
+  "affected_versions": "< 7.5",
+  "fixed_version": "7.5",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "IIS HTTP.sys RCE (MS15-034) via crafted Range header — remote code execution, wormable.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1635"
+ },
+ {
+  "cve_id": "CVE-2022-35753",
+  "technology": "IIS",
+  "affected_versions": "< 10.0",
+  "fixed_version": "10.0",
+  "severity": "HIGH",
+  "cvss_score": 8.1,
+  "description": "Windows Secure Socket Tunneling Protocol (SSTP) RCE via crafted packet.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-35753"
+ },
+ {
+  "cve_id": "CVE-2021-26414",
+  "technology": "IIS",
+  "affected_versions": "< 10.0",
+  "fixed_version": "10.0",
+  "severity": "HIGH",
+  "cvss_score": 7.8,
+  "description": "Windows DCOM Server Security Feature Bypass allows elevated COM object activation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26414"
+ },
+ {
+  "cve_id": "CVE-2020-1147",
+  "technology": "ASP.NET",
+  "affected_versions": "< 4.8",
+  "fixed_version": "4.8",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "ASP.NET and .NET Framework RCE via crafted XML document passed to a vulnerable XML component.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-1147"
+ },
+ {
+  "cve_id": "CVE-2020-0688",
+  "technology": "ASP.NET",
+  "affected_versions": "< 4.8",
+  "fixed_version": "4.8",
+  "severity": "HIGH",
+  "cvss_score": 8.8,
+  "description": "Microsoft Exchange Server RCE via static validation key in ASP.NET view state.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-0688"
+ },
+ {
+  "cve_id": "CVE-2017-8759",
+  "technology": "ASP.NET",
+  "affected_versions": "< 4.7",
+  "fixed_version": "4.7",
+  "severity": "HIGH",
+  "cvss_score": 7.8,
+  "description": ".NET Framework RCE via crafted SOAP WSDL response exploiting SOAP moniker.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8759"
+ },
+ {
+  "cve_id": "CVE-2014-4073",
+  "technology": "ASP.NET",
+  "affected_versions": "< 4.5.2",
+  "fixed_version": "4.5.2",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "ASP.NET .NET Framework elevation of privilege via machine key and padding oracle attack.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-4073"
+ },
+ {
+  "cve_id": "CVE-2011-3414",
+  "technology": "ASP.NET",
+  "affected_versions": "< 4.0",
+  "fixed_version": "4.0",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "ASP.NET hash collision DoS via crafted form POST body exploiting hashtable collision.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2011-3414"
+ },
+ {
+  "cve_id": "CVE-2023-21538",
+  "technology": "ASP.NET",
+  "affected_versions": "< 7.0",
+  "fixed_version": "7.0",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": ".NET < 7.0 DoS vulnerability via malformed X509 certificate chain validation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-21538"
+ },
+ {
+  "cve_id": "CVE-2023-46298",
+  "technology": "Next.js",
+  "affected_versions": "< 13.4.20",
+  "fixed_version": "13.4.20",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Next.js < 13.4.20 DoS via crafted HTTP request to server-side rendering endpoint.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46298"
+ },
+ {
+  "cve_id": "CVE-2022-21721",
+  "technology": "Next.js",
+  "affected_versions": "< 12.1.0",
+  "fixed_version": "12.1.0",
+  "severity": "HIGH",
+  "cvss_score": 7.4,
+  "description": "Next.js < 12.1.0 open redirect via crafted URL in next/link component.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21721"
+ },
+ {
+  "cve_id": "CVE-2022-21720",
+  "technology": "Next.js",
+  "affected_versions": "< 12.0.9",
+  "fixed_version": "12.0.9",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Next.js < 12.0.9 SSRF via crafted URL in image optimization endpoint.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21720"
+ },
+ {
+  "cve_id": "CVE-2021-43803",
+  "technology": "Next.js",
+  "affected_versions": "< 12.0.5",
+  "fixed_version": "12.0.5",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Next.js < 12.0.5 DoS via crafted HTTP request with crafted query strings.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43803"
+ },
+ {
+  "cve_id": "CVE-2025-29927",
+  "technology": "Next.js",
+  "affected_versions": "< 15.2.3",
+  "fixed_version": "15.2.3",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "Next.js < 15.2.3 middleware auth bypass via crafted x-middleware-subrequest header.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+ },
+ {
+  "cve_id": "CVE-2022-39225",
+  "technology": "Vue.js",
+  "affected_versions": "< 3.2.45",
+  "fixed_version": "3.2.45",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Vue.js < 3.2.45 XSS via crafted component template with unescaped user input.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-39225"
+ },
+ {
+  "cve_id": "CVE-2021-32826",
+  "technology": "Vue.js",
+  "affected_versions": "< 3.2.0",
+  "fixed_version": "3.2.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Vue.js < 3.2.0 XSS via attribute injection in v-bind with crafted object keys.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32826"
+ },
+ {
+  "cve_id": "CVE-2020-11022",
+  "technology": "Vue.js",
+  "affected_versions": "< 3.0.0",
+  "fixed_version": "3.0.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Vue.js bundled jQuery < 3.5.0 XSS via DOM manipulation selector regex.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022"
+ },
+ {
+  "cve_id": "CVE-2022-24086",
+  "technology": "Magento",
+  "affected_versions": "< 2.4.3-p1",
+  "fixed_version": "2.4.3-p1",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 2.4.3-p1 RCE via improper input validation in checkout process — no auth required.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-24086"
+ },
+ {
+  "cve_id": "CVE-2021-21024",
+  "technology": "Magento",
+  "affected_versions": "< 2.4.2",
+  "fixed_version": "2.4.2",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "Magento < 2.4.2 blind SQL injection via REST API product attribute filter.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21024"
+ },
+ {
+  "cve_id": "CVE-2020-24407",
+  "technology": "Magento",
+  "affected_versions": "< 2.4.1",
+  "fixed_version": "2.4.1",
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "description": "Magento < 2.4.1 RCE via file upload in product import with crafted CSV.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-24407"
+ },
+ {
+  "cve_id": "CVE-2019-8144",
+  "technology": "Magento",
+  "affected_versions": "< 2.3.4",
+  "fixed_version": "2.3.4",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 2.3.4 RCE via unauthorized access to PageBuilder content preview.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-8144"
+ },
+ {
+  "cve_id": "CVE-2019-7139",
+  "technology": "Magento",
+  "affected_versions": "< 2.3.1",
+  "fixed_version": "2.3.1",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 2.3.1 SQL injection via crafted URL parameter in product list filtering.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-7139"
+ },
+ {
+  "cve_id": "CVE-2019-7143",
+  "technology": "Magento",
+  "affected_versions": "< 2.3.1",
+  "fixed_version": "2.3.1",
+  "severity": "HIGH",
+  "cvss_score": 8.1,
+  "description": "Magento < 2.3.1 RCE via crafted media upload exploiting path traversal in image resizer.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-7143"
+ },
+ {
+  "cve_id": "CVE-2018-7678",
+  "technology": "Magento",
+  "affected_versions": "< 2.2.3",
+  "fixed_version": "2.2.3",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 2.2.3 SQL injection via crafted category filter in storefront URL.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7678"
+ },
+ {
+  "cve_id": "CVE-2017-7391",
+  "technology": "Magento",
+  "affected_versions": "< 2.1.7",
+  "fixed_version": "2.1.7",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 2.1.7 stored XSS via crafted product name in admin panel.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7391"
+ },
+ {
+  "cve_id": "CVE-2016-4010",
+  "technology": "Magento",
+  "affected_versions": "< 2.0.6",
+  "fixed_version": "2.0.6",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 2.0.6 RCE via crafted serialized object in the customer_segments table.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-4010"
+ },
+ {
+  "cve_id": "CVE-2015-1397",
+  "technology": "Magento",
+  "affected_versions": "< 1.9.1.1",
+  "fixed_version": "1.9.1.1",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Magento < 1.9.1.1 SQL injection via crafted URL in admin CSRF token validation.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1397"
+ },
+ {
+  "cve_id": "CVE-2023-30581",
+  "technology": "Node.js",
+  "affected_versions": "< 20.3.1",
+  "fixed_version": "20.3.1",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Node.js < 20.3.1 permission model bypass via crafted path with null byte.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30581"
+ },
+ {
+  "cve_id": "CVE-2022-32212",
+  "technology": "Node.js",
+  "affected_versions": "< 18.5.0",
+  "fixed_version": "18.5.0",
+  "severity": "HIGH",
+  "cvss_score": 8.1,
+  "description": "Node.js < 18.5.0 DNS rebinding attack bypass via crafted isIPv4/isIPv6 check.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32212"
+ },
+ {
+  "cve_id": "CVE-2021-22931",
+  "technology": "Node.js",
+  "affected_versions": "< 16.6.2",
+  "fixed_version": "16.6.2",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Node.js < 16.6.2 RCE via improper handling of URI encoded characters in libuv.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22931"
+ },
+ {
+  "cve_id": "CVE-2020-8174",
+  "technology": "Node.js",
+  "affected_versions": "< 14.5.0",
+  "fixed_version": "14.5.0",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "description": "Node.js < 14.5.0 napi_get_value_string_* memory corruption allows RCE.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8174"
+ },
+ {
+  "cve_id": "CVE-2019-15604",
+  "technology": "Node.js",
+  "affected_versions": "< 12.15.0",
+  "fixed_version": "12.15.0",
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "description": "Node.js < 12.15.0 DoS via crafted HTTP request with malformed data in TLS ClientHello.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-15604"
+ },
+ {
+  "cve_id": "CVE-2019-8331",
+  "technology": "Bootstrap",
+  "affected_versions": "< 4.3.1",
+  "fixed_version": "4.3.1",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Bootstrap < 4.3.1 XSS in tooltip/popover data-template attribute via crafted HTML.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-8331"
+ },
+ {
+  "cve_id": "CVE-2018-14041",
+  "technology": "Bootstrap",
+  "affected_versions": "< 4.1.2",
+  "fixed_version": "4.1.2",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Bootstrap < 4.1.2 XSS in data-target attribute of scrollspy component.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-14041"
+ },
+ {
+  "cve_id": "CVE-2016-10735",
+  "technology": "Bootstrap",
+  "affected_versions": "< 3.4.0",
+  "fixed_version": "3.4.0",
+  "severity": "MEDIUM",
+  "cvss_score": 6.1,
+  "description": "Bootstrap < 3.4.0 XSS in data-target attribute allows DOM-based script injection.",
+  "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10735"
+ }
+]
