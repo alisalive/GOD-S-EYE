@@ -1,0 +1,2 @@
+# helper/reference scripts (data generator, parity harnesses) are not the tool itself
+*.py linguist-detectable=false
